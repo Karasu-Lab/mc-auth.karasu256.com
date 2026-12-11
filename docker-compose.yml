@@ -1,0 +1,8 @@
+name: karasu256-mc-auth
+
+services:
+  d1-migrate:
+    build:
+      context: ./d1-migrate
+    volumes:
+      - .:/mc-auth
